@@ -1,0 +1,3 @@
+Road Map - March 2018
+- Flesh out the mathematics for three independent binary classifiers. This simple example has all the features of the algebraic approach to ground truth inference. This work can be found in the Mathematica notebook - [Independent Binary Classifiers](../classification/IndependenBinaryClassifiers.nb)
+- Finish demonstration of time constant measurement in ad-tech database using daily HyperLogLog sketches. [README.md](../hyperloglog/README.md)
